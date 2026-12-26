@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pwsafe"
+version = "1.0.0"
+description = "A small, readable reference for safe password storage, lockout and sessions."
+authors = [{ name = "Shoaib Bin Rashid" }]
+license = "MIT"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools]
+packages = ["pwsafe"]
